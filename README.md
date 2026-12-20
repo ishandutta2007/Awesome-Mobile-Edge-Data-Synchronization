@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Mobile-Edge-Data-Synchronization/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Mobile-Edge-Data-Synchronization?style=flat-square" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Mobile-Edge-Data-Synchronization/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Mobile-Edge-Data-Synchronization?style=flat-square" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -64,81 +64,81 @@ Sorted by **Company Size (Market Cap / Valuation / Revenue)** descending:
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by **GitHub Stars** descending:
+Sorted by **GitHub_Stars** descending:
 
-- **[RxDB (`pubkey/rxdb`)](https://github.com/pubkey/rxdb)** [![GitHub stars](https://img.shields.io/github/stars/pubkey/rxdb?style=social&color=white)](https://github.com/pubkey/rxdb/stargazers)  
+- **[RxDB (`pubkey/rxdb`)](https://github.com/pubkey/rxdb)** [![GitHub_Stars](https://img.shields.io/github/stars/pubkey/rxdb?style=social&color=white)](https://github.com/pubkey/rxdb/stargazers)  
   Apache-2.0 reactive, offline-first NoSQL database for JavaScript, React Native, Capacitor, and Electron backed by IndexedDB, SQLite, or OPFS.
 
-- **[Yjs (`yjs/yjs`)](https://github.com/yjs/yjs)** [![GitHub stars](https://img.shields.io/github/stars/yjs/yjs?style=social&color=white)](https://github.com/yjs/yjs/stargazers)  
+- **[Yjs (`yjs/yjs`)](https://github.com/yjs/yjs)** [![GitHub_Stars](https://img.shields.io/github/stars/yjs/yjs?style=social&color=white)](https://github.com/yjs/yjs/stargazers)  
   High-performance modular CRDT framework for building collaborative offline-first and peer-to-peer applications.
 
-- **[PouchDB (`pouchdb/pouchdb`)](https://github.com/pouchdb/pouchdb)** [![GitHub stars](https://img.shields.io/github/stars/pouchdb/pouchdb?style=social&color=white)](https://github.com/pouchdb/pouchdb/stargazers)  
+- **[PouchDB (`pouchdb/pouchdb`)](https://github.com/pouchdb/pouchdb)** [![GitHub_Stars](https://img.shields.io/github/stars/pouchdb/pouchdb?style=social&color=white)](https://github.com/pouchdb/pouchdb/stargazers)  
   Battle-tested open-source JavaScript database inspired by Apache CouchDB that persists data locally offline and replicates seamlessly with CouchDB-compatible servers.
 
-- **[WatermelonDB (`Nozbe/WatermelonDB`)](https://github.com/Nozbe/WatermelonDB)** [![GitHub stars](https://img.shields.io/github/stars/Nozbe/WatermelonDB?style=social&color=white)](https://github.com/Nozbe/WatermelonDB/stargazers)  
+- **[WatermelonDB (`Nozbe/WatermelonDB`)](https://github.com/Nozbe/WatermelonDB)** [![GitHub_Stars](https://img.shields.io/github/stars/Nozbe/WatermelonDB?style=social&color=white)](https://github.com/Nozbe/WatermelonDB/stargazers)  
   Open-source reactive database framework built on SQLite for React Native and web apps, engineered for tens of thousands of records and custom pull/push sync.
 
-- **[ElectricSQL (`electric-sql/electric`)](https://github.com/electric-sql/electric)** [![GitHub stars](https://img.shields.io/github/stars/electric-sql/electric?style=social&color=white)](https://github.com/electric-sql/electric/stargazers)  
+- **[ElectricSQL (`electric-sql/electric`)](https://github.com/electric-sql/electric)** [![GitHub_Stars](https://img.shields.io/github/stars/electric-sql/electric?style=social&color=white)](https://github.com/electric-sql/electric/stargazers)  
   Open-source Elixir-based PostgreSQL sync engine streaming logical replication changes over HTTP into local client databases and PGlite.
 
-- **[Automerge (`automerge/automerge`)](https://github.com/automerge/automerge)** [![GitHub stars](https://img.shields.io/github/stars/automerge/automerge?style=social&color=white)](https://github.com/automerge/automerge/stargazers)  
+- **[Automerge (`automerge/automerge`)](https://github.com/automerge/automerge)** [![GitHub_Stars](https://img.shields.io/github/stars/automerge/automerge?style=social&color=white)](https://github.com/automerge/automerge/stargazers)  
   Rust/WASM JSON CRDT library enabling local-first data structures with automatic conflict-free merging across mobile and web devices.
 
-- **[Loro (`loro-dev/loro`)](https://github.com/loro-dev/loro)** [![GitHub stars](https://img.shields.io/github/stars/loro-dev/loro?style=social&color=white)](https://github.com/loro-dev/loro/stargazers)  
+- **[Loro (`loro-dev/loro`)](https://github.com/loro-dev/loro)** [![GitHub_Stars](https://img.shields.io/github/stars/loro-dev/loro?style=social&color=white)](https://github.com/loro-dev/loro/stargazers)  
   High-performance Rust CRDT library supporting rich text, list, map, and tree structures for local-first and edge collaboration.
 
-- **[TinyBase (`tinyplex/tinybase`)](https://github.com/tinyplex/tinybase)** [![GitHub stars](https://img.shields.io/github/stars/tinyplex/tinybase?style=social&color=white)](https://github.com/tinyplex/tinybase/stargazers)  
+- **[TinyBase (`tinyplex/tinybase`)](https://github.com/tinyplex/tinybase)** [![GitHub_Stars](https://img.shields.io/github/stars/tinyplex/tinybase?style=social&color=white)](https://github.com/tinyplex/tinybase/stargazers)  
   Lightweight reactive data store and CRDT sync engine for TypeScript/JavaScript supporting Expo SQLite, PGlite, IndexedDB, Yjs, and WebSocket synchronizers.
 
-- **[cr-sqlite (`vlcn-io/cr-sqlite`)](https://github.com/vlcn-io/cr-sqlite)** [![GitHub stars](https://img.shields.io/github/stars/vlcn-io/cr-sqlite?style=social&color=white)](https://github.com/vlcn-io/cr-sqlite/stargazers)  
+- **[cr-sqlite (`vlcn-io/cr-sqlite`)](https://github.com/vlcn-io/cr-sqlite)** [![GitHub_Stars](https://img.shields.io/github/stars/vlcn-io/cr-sqlite?style=social&color=white)](https://github.com/vlcn-io/cr-sqlite/stargazers)  
   C/Rust loadable SQLite extension enabling multi-writer Conflict-Free Replicated Data Types (CRDTs) and cell-level delta merging across edge devices.
 
-- **[LiveStore (`livestorejs/livestore`)](https://github.com/livestorejs/livestore)** [![GitHub stars](https://img.shields.io/github/stars/livestorejs/livestore?style=social&color=white)](https://github.com/livestorejs/livestore/stargazers)  
+- **[LiveStore (`livestorejs/livestore`)](https://github.com/livestorejs/livestore)** [![GitHub_Stars](https://img.shields.io/github/stars/livestorejs/livestore?style=social&color=white)](https://github.com/livestorejs/livestore/stargazers)  
   Next-generation event-sourced local-first state management framework powered by reactive SQLite and a built-in synchronization engine.
 
-- **[Zero (`rocicorp/mono`)](https://github.com/rocicorp/mono)** [![GitHub stars](https://img.shields.io/github/stars/rocicorp/mono?style=social&color=white)](https://github.com/rocicorp/mono/stargazers)  
+- **[Zero (`rocicorp/mono`)](https://github.com/rocicorp/mono)** [![GitHub_Stars](https://img.shields.io/github/stars/rocicorp/mono?style=social&color=white)](https://github.com/rocicorp/mono/stargazers)  
   Open-source general-purpose sync engine from the creators of Replicache syncing PostgreSQL into client-side SQLite WASM with instant optimistic mutations.
 
-- **[Triplit (`aspen-cloud/triplit`)](https://github.com/aspen-cloud/triplit)** [![GitHub stars](https://img.shields.io/github/stars/aspen-cloud/triplit?style=social&color=white)](https://github.com/aspen-cloud/triplit/stargazers)  
+- **[Triplit (`aspen-cloud/triplit`)](https://github.com/aspen-cloud/triplit)** [![GitHub_Stars](https://img.shields.io/github/stars/aspen-cloud/triplit?style=social&color=white)](https://github.com/aspen-cloud/triplit/stargazers)  
   Open-source full-stack database and sync engine synchronizing structured relational data between server and browser/mobile clients in real time.
 
-- **[SQLSync (`orbitinghail/sqlsync`)](https://github.com/orbitinghail/sqlsync)** [![GitHub stars](https://img.shields.io/github/stars/orbitinghail/sqlsync?style=social&color=white)](https://github.com/orbitinghail/sqlsync/stargazers)  
+- **[SQLSync (`orbitinghail/sqlsync`)](https://github.com/orbitinghail/sqlsync)** [![GitHub_Stars](https://img.shields.io/github/stars/orbitinghail/sqlsync?style=social&color=white)](https://github.com/orbitinghail/sqlsync/stargazers)  
   Rust collaborative offline-first SQLite wrapper syncing state across devices and edge workers.
 
-- **[Evolu (`evoluhq/evolu`)](https://github.com/evoluhq/evolu)** [![GitHub stars](https://img.shields.io/github/stars/evoluhq/evolu?style=social&color=white)](https://github.com/evoluhq/evolu/stargazers)  
+- **[Evolu (`evoluhq/evolu`)](https://github.com/evoluhq/evolu)** [![GitHub_Stars](https://img.shields.io/github/stars/evoluhq/evolu?style=social&color=white)](https://github.com/evoluhq/evolu/stargazers)  
   Privacy-first, end-to-end encrypted local-first SQLite platform with typed schemas and CRDT synchronization for React, React Native, and Expo.
 
-- **[sqlite-sync (`sqliteai/sqlite-sync`)](https://github.com/sqliteai/sqlite-sync)** [![GitHub stars](https://img.shields.io/github/stars/sqliteai/sqlite-sync?style=social&color=white)](https://github.com/sqliteai/sqlite-sync/stargazers)  
+- **[sqlite-sync (`sqliteai/sqlite-sync`)](https://github.com/sqliteai/sqlite-sync)** [![GitHub_Stars](https://img.shields.io/github/stars/sqliteai/sqlite-sync?style=social&color=white)](https://github.com/sqliteai/sqlite-sync/stargazers)  
   CRDT-based offline-first sync extension for SQLite synchronizing mobile, desktop, and AI agent databases automatically with PostgreSQL, Supabase, or SQLite Cloud.
 
-- **[PowerSync Service (`powersync-ja/powersync-service`)](https://github.com/powersync-ja/powersync-service)** [![GitHub stars](https://img.shields.io/github/stars/powersync-ja/powersync-service?style=social&color=white)](https://github.com/powersync-ja/powersync-service/stargazers)  
+- **[PowerSync Service (`powersync-ja/powersync-service`)](https://github.com/powersync-ja/powersync-service)** [![GitHub_Stars](https://img.shields.io/github/stars/powersync-ja/powersync-service?style=social&color=white)](https://github.com/powersync-ja/powersync-service/stargazers)  
   Open-source sync engine and Apache-2.0 client SDKs (Flutter, React Native, Swift, Kotlin, JS) bi-directionally syncing Postgres, MongoDB, and MySQL with local SQLite.
 
-- **[Syncular (`syncular/syncular`)](https://github.com/syncular/syncular)** [![GitHub stars](https://img.shields.io/github/stars/syncular/syncular?style=social&color=white)](https://github.com/syncular/syncular/stargazers)  
+- **[Syncular (`syncular/syncular`)](https://github.com/syncular/syncular)** [![GitHub_Stars](https://img.shields.io/github/stars/syncular/syncular?style=social&color=white)](https://github.com/syncular/syncular/stargazers)  
   Offline-first SQL synchronization engine with TypeScript and Rust cores keeping local SQLite databases in sync across Swift, Kotlin, Flutter, React Native, and OPFS via a server commit log.
 
-- **[Jazz (`garden-co/jazz`)](https://github.com/garden-co/jazz)** [![GitHub stars](https://img.shields.io/github/stars/garden-co/jazz?style=social&color=white)](https://github.com/garden-co/jazz/stargazers)  
+- **[Jazz (`garden-co/jazz`)](https://github.com/garden-co/jazz)** [![GitHub_Stars](https://img.shields.io/github/stars/garden-co/jazz?style=social&color=white)](https://github.com/garden-co/jazz/stargazers)  
   MIT-licensed distributed state and local-first sync framework providing end-to-end encrypted collaborative values (`CoValues`) across mobile and web.
 
-- **[SyncUp (`siddarthkay/syncup`)](https://github.com/siddarthkay/syncup)** [![GitHub stars](https://img.shields.io/github/stars/siddarthkay/syncup?style=social&color=white)](https://github.com/siddarthkay/syncup/stargazers)  
+- **[SyncUp (`siddarthkay/syncup`)](https://github.com/siddarthkay/syncup)** [![GitHub_Stars](https://img.shields.io/github/stars/siddarthkay/syncup?style=social&color=white)](https://github.com/siddarthkay/syncup/stargazers)  
   Open-source React Native + GoMobile Syncthing client synchronizing edge files across iOS and Android.
 
-- **[Loomabase (`JustVugg/loomabase`)](https://github.com/JustVugg/loomabase)** [![GitHub stars](https://img.shields.io/github/stars/JustVugg/loomabase?style=social&color=white)](https://github.com/JustVugg/loomabase/stargazers)  
+- **[Loomabase (`JustVugg/loomabase`)](https://github.com/JustVugg/loomabase)** [![GitHub_Stars](https://img.shields.io/github/stars/JustVugg/loomabase?style=social&color=white)](https://github.com/JustVugg/loomabase/stargazers)  
   Auditable Rust offline-first synchronization engine connecting client SQLite databases with PostgreSQL using column-level LWW CRDT registers and Lamport clocks.
 
-- **[self-sync (`michaelshimeles/self-sync`)](https://github.com/michaelshimeles/self-sync)** [![GitHub stars](https://img.shields.io/github/stars/michaelshimeles/self-sync?style=social&color=white)](https://github.com/michaelshimeles/self-sync/stargazers)  
+- **[self-sync (`michaelshimeles/self-sync`)](https://github.com/michaelshimeles/self-sync)** [![GitHub_Stars](https://img.shields.io/github/stars/michaelshimeles/self-sync?style=social&color=white)](https://github.com/michaelshimeles/self-sync/stargazers)  
   Lightweight TypeScript local-first sync engine over IndexedDB, Postgres, and MySQL.
 
-- **[synclets (`tinyplex/synclets`)](https://github.com/tinyplex/synclets)** [![GitHub stars](https://img.shields.io/github/stars/tinyplex/synclets?style=social&color=white)](https://github.com/tinyplex/synclets/stargazers)  
+- **[synclets (`tinyplex/synclets`)](https://github.com/tinyplex/synclets)** [![GitHub_Stars](https://img.shields.io/github/stars/tinyplex/synclets?style=social&color=white)](https://github.com/tinyplex/synclets/stargazers)  
   Minimalist TypeScript synclets for local-first applications.
 
-- **[Syncable (`Mr-Pepe/syncable`)](https://github.com/Mr-Pepe/syncable)** [![GitHub stars](https://img.shields.io/github/stars/Mr-Pepe/syncable?style=social&color=white)](https://github.com/Mr-Pepe/syncable/stargazers)  
+- **[Syncable (`Mr-Pepe/syncable`)](https://github.com/Mr-Pepe/syncable)** [![GitHub_Stars](https://img.shields.io/github/stars/Mr-Pepe/syncable?style=social&color=white)](https://github.com/Mr-Pepe/syncable/stargazers)  
   Open-source Flutter library providing offline-first multi-device data synchronization between local Drift SQLite databases and Supabase backends.
 
-- **[Android-Offline-First-Supabase-Library](https://github.com/novumlogic/Android-Offline-First-Supabase-Library)** [![GitHub stars](https://img.shields.io/github/stars/novumlogic/Android-Offline-First-Supabase-Library?style=social&color=white)](https://github.com/novumlogic/Android-Offline-First-Supabase-Library/stargazers)  
+- **[Android-Offline-First-Supabase-Library](https://github.com/novumlogic/Android-Offline-First-Supabase-Library)** [![GitHub_Stars](https://img.shields.io/github/stars/novumlogic/Android-Offline-First-Supabase-Library?style=social&color=white)](https://github.com/novumlogic/Android-Offline-First-Supabase-Library/stargazers)  
   Kotlin Android synchronization library managing offline consistency, network change triggers, and conflict resolution between local Room SQLite and Supabase.
 
-- **[Android P2P Sync (`opensrp/android-p2p-sync`)](https://github.com/opensrp/android-p2p-sync)** [![GitHub stars](https://img.shields.io/github/stars/opensrp/android-p2p-sync?style=social&color=white)](https://github.com/opensrp/android-p2p-sync/stargazers)  
+- **[Android P2P Sync (`opensrp/android-p2p-sync`)](https://github.com/opensrp/android-p2p-sync)** [![GitHub_Stars](https://img.shields.io/github/stars/opensrp/android-p2p-sync?style=social&color=white)](https://github.com/opensrp/android-p2p-sync/stargazers)  
   Open-source Android library wrapping Google Nearby Connections API to synchronize SQLite records directly peer-to-peer between field devices without internet.
 
 **Frameworks for building custom systems**: Combine **PowerSync / ElectricSQL / Syncular** with **PostgreSQL**, **WatermelonDB / Drift / Expo SQLite**, **cr-sqlite**, and **Google Nearby Connections / WebRTC** for resilient cloud-to-edge and peer-to-peer mobile synchronization.
@@ -173,4 +173,4 @@ If you'd like to support my open-source work, you can buy me a coffee via my **[
 
 ## ⚖️ Disclaimer
 
-This list is for informational purposes only. Pricing, valuations, star counts, and product features are subject to change—always verify directly with the respective providers.
+This list is for informational purposes only. Pricing, valuations, Stars_Counts, and product features are subject to change—always verify directly with the respective providers.
